@@ -1,2 +1,2 @@
 Welcome to the Chai4SoWell wiki!
-Social welfare app
+Social welfare application using blockchain
